@@ -2,7 +2,7 @@
   "topics": {
     "System Concepts": {
       "file": "topic-system-concepts.pdf",
-      "count": 35,
+      "count": 38,
       "pages": 2,
       "sheets": 1,
       "fontMin": 9.2,
@@ -10,7 +10,7 @@
     },
     "SDLC & Models": {
       "file": "topic-sdlc-models.pdf",
-      "count": 86,
+      "count": 96,
       "pages": 4,
       "sheets": 2,
       "fontMin": 8.2,
@@ -18,23 +18,23 @@
     },
     "Feasibility & Requirements": {
       "file": "topic-feasibility-requirements.pdf",
-      "count": 120,
-      "pages": 5,
+      "count": 135,
+      "pages": 6,
       "sheets": 3,
-      "fontMin": 9,
+      "fontMin": 8.8,
       "keyExtraPage": false
     },
     "Structured Analysis": {
       "file": "topic-structured-analysis.pdf",
-      "count": 43,
-      "pages": 2,
-      "sheets": 1,
-      "fontMin": 9.6,
+      "count": 52,
+      "pages": 3,
+      "sheets": 2,
+      "fontMin": 9.2,
       "keyExtraPage": false
     },
     "Decision Tools & Forms": {
       "file": "topic-decision-tools-forms.pdf",
-      "count": 39,
+      "count": 42,
       "pages": 2,
       "sheets": 1,
       "fontMin": 10,
@@ -42,7 +42,7 @@
     },
     "System Design & Modularity": {
       "file": "topic-system-design-modularity.pdf",
-      "count": 77,
+      "count": 84,
       "pages": 4,
       "sheets": 2,
       "fontMin": 8.4,
@@ -50,33 +50,33 @@
     },
     "Object-Oriented Design & UML": {
       "file": "topic-object-oriented-design-uml.pdf",
-      "count": 50,
-      "pages": 2,
-      "sheets": 1,
-      "fontMin": 8.2,
+      "count": 58,
+      "pages": 3,
+      "sheets": 2,
+      "fontMin": 8.8,
       "keyExtraPage": false
     },
     "Development & Documentation": {
       "file": "topic-development-documentation.pdf",
-      "count": 48,
+      "count": 49,
       "pages": 2,
       "sheets": 1,
-      "fontMin": 8.8,
+      "fontMin": 8.4,
       "keyExtraPage": false
     },
     "Testing & V&V": {
       "file": "topic-testing-v-v.pdf",
-      "count": 113,
-      "pages": 5,
+      "count": 130,
+      "pages": 6,
       "sheets": 3,
       "fontMin": 8.8,
       "keyExtraPage": false
     },
     "Maintenance & Quality": {
       "file": "topic-maintenance-quality.pdf",
-      "count": 92,
-      "pages": 4,
-      "sheets": 2,
+      "count": 101,
+      "pages": 5,
+      "sheets": 3,
       "fontMin": 8.6,
       "keyExtraPage": false
     }
