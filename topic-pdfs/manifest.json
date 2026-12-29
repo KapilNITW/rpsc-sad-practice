@@ -1,0 +1,85 @@
+{
+  "topics": {
+    "System Concepts": {
+      "file": "topic-system-concepts.pdf",
+      "count": 35,
+      "pages": 2,
+      "sheets": 1,
+      "fontMin": 9.2,
+      "keyExtraPage": false
+    },
+    "SDLC & Models": {
+      "file": "topic-sdlc-models.pdf",
+      "count": 86,
+      "pages": 4,
+      "sheets": 2,
+      "fontMin": 8.2,
+      "keyExtraPage": false
+    },
+    "Feasibility & Requirements": {
+      "file": "topic-feasibility-requirements.pdf",
+      "count": 120,
+      "pages": 5,
+      "sheets": 3,
+      "fontMin": 9,
+      "keyExtraPage": false
+    },
+    "Structured Analysis": {
+      "file": "topic-structured-analysis.pdf",
+      "count": 43,
+      "pages": 2,
+      "sheets": 1,
+      "fontMin": 9.6,
+      "keyExtraPage": false
+    },
+    "Decision Tools & Forms": {
+      "file": "topic-decision-tools-forms.pdf",
+      "count": 39,
+      "pages": 2,
+      "sheets": 1,
+      "fontMin": 10,
+      "keyExtraPage": false
+    },
+    "System Design & Modularity": {
+      "file": "topic-system-design-modularity.pdf",
+      "count": 77,
+      "pages": 4,
+      "sheets": 2,
+      "fontMin": 8.4,
+      "keyExtraPage": false
+    },
+    "Object-Oriented Design & UML": {
+      "file": "topic-object-oriented-design-uml.pdf",
+      "count": 50,
+      "pages": 2,
+      "sheets": 1,
+      "fontMin": 8.2,
+      "keyExtraPage": false
+    },
+    "Development & Documentation": {
+      "file": "topic-development-documentation.pdf",
+      "count": 48,
+      "pages": 2,
+      "sheets": 1,
+      "fontMin": 8.8,
+      "keyExtraPage": false
+    },
+    "Testing & V&V": {
+      "file": "topic-testing-v-v.pdf",
+      "count": 113,
+      "pages": 5,
+      "sheets": 3,
+      "fontMin": 8.8,
+      "keyExtraPage": false
+    },
+    "Maintenance & Quality": {
+      "file": "topic-maintenance-quality.pdf",
+      "count": 92,
+      "pages": 4,
+      "sheets": 2,
+      "fontMin": 8.6,
+      "keyExtraPage": false
+    }
+  },
+  "chapters": {}
+}
