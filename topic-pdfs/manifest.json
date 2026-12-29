@@ -2,7 +2,7 @@
   "topics": {
     "System Concepts": {
       "file": "topic-system-concepts.pdf",
-      "count": 38,
+      "count": 39,
       "pages": 2,
       "sheets": 1,
       "fontMin": 9.2,
@@ -10,7 +10,7 @@
     },
     "SDLC & Models": {
       "file": "topic-sdlc-models.pdf",
-      "count": 96,
+      "count": 99,
       "pages": 4,
       "sheets": 2,
       "fontMin": 8.2,
@@ -18,7 +18,7 @@
     },
     "Feasibility & Requirements": {
       "file": "topic-feasibility-requirements.pdf",
-      "count": 135,
+      "count": 144,
       "pages": 6,
       "sheets": 3,
       "fontMin": 8.8,
@@ -26,7 +26,7 @@
     },
     "Structured Analysis": {
       "file": "topic-structured-analysis.pdf",
-      "count": 52,
+      "count": 56,
       "pages": 3,
       "sheets": 2,
       "fontMin": 9.2,
@@ -42,7 +42,7 @@
     },
     "System Design & Modularity": {
       "file": "topic-system-design-modularity.pdf",
-      "count": 84,
+      "count": 89,
       "pages": 4,
       "sheets": 2,
       "fontMin": 8.4,
@@ -50,7 +50,7 @@
     },
     "Object-Oriented Design & UML": {
       "file": "topic-object-oriented-design-uml.pdf",
-      "count": 58,
+      "count": 60,
       "pages": 3,
       "sheets": 2,
       "fontMin": 8.8,
@@ -58,15 +58,15 @@
     },
     "Development & Documentation": {
       "file": "topic-development-documentation.pdf",
-      "count": 49,
-      "pages": 2,
-      "sheets": 1,
-      "fontMin": 8.4,
+      "count": 51,
+      "pages": 3,
+      "sheets": 2,
+      "fontMin": 8.6,
       "keyExtraPage": false
     },
     "Testing & V&V": {
       "file": "topic-testing-v-v.pdf",
-      "count": 130,
+      "count": 133,
       "pages": 6,
       "sheets": 3,
       "fontMin": 8.8,
@@ -74,7 +74,7 @@
     },
     "Maintenance & Quality": {
       "file": "topic-maintenance-quality.pdf",
-      "count": 101,
+      "count": 106,
       "pages": 5,
       "sheets": 3,
       "fontMin": 8.6,
