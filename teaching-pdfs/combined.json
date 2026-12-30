@@ -1,0 +1,62 @@
+{
+  "topics": {
+    "file": "all-practice.pdf",
+    "count": 122,
+    "pages": 10,
+    "sheets": 5,
+    "topics": 10,
+    "bookmarks": [
+      [
+        1,
+        "System Concepts (8 Q)",
+        1
+      ],
+      [
+        1,
+        "SDLC & Models (20 Q)",
+        2
+      ],
+      [
+        1,
+        "Feasibility & Requirements (21 Q)",
+        3
+      ],
+      [
+        1,
+        "Structured Analysis (4 Q)",
+        4
+      ],
+      [
+        1,
+        "Decision Tools & Forms (1 Q)",
+        5
+      ],
+      [
+        1,
+        "System Design & Modularity (24 Q)",
+        6
+      ],
+      [
+        1,
+        "Object-Oriented Design & UML (9 Q)",
+        7
+      ],
+      [
+        1,
+        "Development & Documentation (7 Q)",
+        8
+      ],
+      [
+        1,
+        "Testing & V&V (14 Q)",
+        9
+      ],
+      [
+        1,
+        "Maintenance & Quality (14 Q)",
+        10
+      ]
+    ],
+    "bytes": 147558
+  }
+}
